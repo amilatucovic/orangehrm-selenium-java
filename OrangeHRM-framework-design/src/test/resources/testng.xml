@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Smoke Tests">
+    <test name="Candidates Tests">
+        <classes>
+            <class name="org.example.tests.CandidatesTest"/>
+        </classes>
+    </test>
+</suite>
