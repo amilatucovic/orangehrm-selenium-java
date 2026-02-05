@@ -61,7 +61,7 @@ mvn clean install
 
 This will download all required dependencies specified in `pom.xml`.
 
-## ▶Running Tests
+## Running Tests
 
 ### Run All Tests
 
@@ -101,5 +101,5 @@ This project was created for educational purposes as part of my Quality Assuranc
 - GitHub: [@amilatucovic](https://github.com/amilatucovic)
 ---
 
-⭐ If you find this project helpful or interesting, please consider giving it a star!
+If you find this project helpful or interesting, please consider giving it a ⭐!
 ---
